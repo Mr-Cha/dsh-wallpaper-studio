@@ -1,0 +1,58 @@
+{
+  "name": "@mr-cha/dsh-wallpaper",
+  "version": "0.1.2",
+  "description": "A DSH sidebar studio for custom and AI-generated interface wallpapers.",
+  "license": "MIT",
+  "author": "Mr-Cha",
+  "homepage": "https://github.com/Mr-Cha/dsh-wallpaper-studio#readme",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Mr-Cha/dsh-wallpaper-studio.git"
+  },
+  "bugs": {
+    "url": "https://github.com/Mr-Cha/dsh-wallpaper-studio/issues"
+  },
+  "keywords": [
+    "deepseek-harness",
+    "dsh",
+    "dsh-plugin",
+    "wallpaper",
+    "ai-image",
+    "ui-plugin"
+  ],
+  "type": "module",
+  "main": "./index.js",
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "lib",
+    "docs",
+    "icon.svg",
+    "cordis.patch.yml",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "test": "node --test tests/*.test.mjs"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true
+    }
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

@@ -1,4 +1,4 @@
 # Mount the host half; ./client registers the sidebar entry and wallpaper UI.
 - insert:
     - id: wallpaper
-      name: '@mr-cha/dsh-wallpaper'
+      name: 'dsh-wallpaper-plugin'

@@ -1,17 +1,17 @@
-/* @mr-cha/dsh-wallpaper — browser half.
+/* dsh-wallpaper-plugin — browser half.
  * Hand-written ModuleLoader wrapper so the plugin needs no build step.
  * All network and credential work stays in the Host half; this module only
  * talks to same-origin /dsh-wallpaper routes and never persists API keys.
  */
 window.__ModuleLoader__.load({
-  id: '@mr-cha/dsh-wallpaper',
+  id: 'dsh-wallpaper-plugin',
   factory(require) {
     'use strict';
     const React = require('react');
     const h = React.createElement;
     const { useCallback, useEffect, useMemo, useRef, useState } = React;
 
-    const PACKAGE_ID = '@mr-cha/dsh-wallpaper';
+    const PACKAGE_ID = 'dsh-wallpaper-plugin';
     const PANEL_ID = 'dsh-wallpaper';
     const API_BASE = '/dsh-wallpaper';
     const STYLE_ID = 'dsh-wallpaper-runtime';

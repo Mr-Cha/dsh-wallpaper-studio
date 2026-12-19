@@ -50,11 +50,14 @@ git clone https://github.com/Mr-Cha/dsh-wallpaper-studio.git
 
 1. 点击左侧栏的 **壁纸**。
 2. 选择一种方式：
+3. <img width="1280" height="820" alt="image" src="https://github.com/user-attachments/assets/c050e248-6bfa-4810-8053-fd1b9d80df50" />
+4. <img width="1280" height="820" alt="image" src="https://github.com/user-attachments/assets/b9545085-2bd2-4f45-ace6-31932c887304" />
+
    - 在「AI 创作壁纸」填写提示词，选好比例，点击 **生成壁纸**；
    - 或切到「自定义接口」，填写配置并保存后再生成；
    - 或把图片拖到「上传自己的壁纸」区域，或点击区域选择文件。
-3. 在「显示效果」里调整铺放方式和壁纸亮度（最高 100% 即原图），点击 **应用显示设置**。
-4. 想还原时，点击预览卡片右上角的 **恢复默认** 并确认。
+5. 在「显示效果」里调整铺放方式和壁纸亮度（最高 100% 即原图），点击 **应用显示设置**。
+6. 想还原时，点击预览卡片右上角的 **恢复默认** 并确认。
 
 ## AI 生成说明
 
